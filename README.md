@@ -1,4 +1,4 @@
-![dsh-mimo-tts]([https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts/blob/main/assets/social.webp](https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts/blob/main/intro.md))
+![dsh-mimo-tts](https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts/blob/main/assets/detail.svg)
 <!--
 **ppy-web/ppy-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
